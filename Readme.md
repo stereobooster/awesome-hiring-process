@@ -233,6 +233,7 @@ Structured approach:
 
 - [The Art of Job Interviewing](https://www.artofwork.co/job-interviewing)
 - [A Structured Approach to Strategic Decisions](https://sloanreview.mit.edu/article/a-structured-approach-to-strategic-decisions/)
+- [Do Async Interviews Work for Senior Engineers?](https://cloudinterview.ai/blog/async-interviews-senior-engineers)
 
 Diversity:
 
