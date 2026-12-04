@@ -70,6 +70,7 @@ Aggregators:
 
 - [Who is hiring?](https://whoishiring.io/)
 - [findwork](https://findwork.dev/)
+- [Tivrin](https://tivrin.com/) (direct company career-portal aggregator across 33,000+ employers with stated-pay benchmarks and open MCP server)
 - [Google](https://careers.google.com/jobs/results/)
 - [tweetjobs](https://tweetjobs.dev/)
 
