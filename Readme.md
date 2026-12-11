@@ -61,6 +61,7 @@ Awesome lists:
 
 Popular boards:
 
+- [CareerBoom](https://careerboom.ai) - AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 - [LinkedIn](https://www.linkedin.com/jobs) ("As of 2015, most of the company's revenue came from selling access to information about its members to recruiters and sales professionals" according to Wikipedia)
 - [stackoverflow](https://stackoverflow.com/jobs)
 - "Y Combinator who's hiring"
