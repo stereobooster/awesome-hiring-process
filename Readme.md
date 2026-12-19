@@ -146,6 +146,7 @@ Other:
 - [I want to share a few common mistakes I keep seeing in interviews at Google, with suggestions for what you can do instead](https://twitter.com/__apf__/status/1138273642494668801?s=20)
 - [What Startups Really Mean By “Why Should We Hire You?”](https://angel.co/blog/what-startups-really-mean-by-why-should-we-hire-you)
 - https://leetcode.com/
+- [AI-enabled coding interview: how to prepare](https://codesolara.com/blog/ai-enabled-coding-interview-how-to-prepare/) (what to ask the recruiter about AI rules for each round, and how to practise on code you did not write)
 
 ## How to negotiate salary and benefits?
 
